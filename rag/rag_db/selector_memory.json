@@ -1,0 +1,27 @@
+{
+  "fill::email address input": {
+    "strategy": "attribute",
+    "attribute": "data-qa",
+    "value": "login-email"
+  },
+  "fill::password input": {
+    "strategy": "attribute",
+    "attribute": "data-qa",
+    "value": "login-password"
+  },
+  "click::login button": {
+    "strategy": "attribute",
+    "attribute": "data-qa",
+    "value": "login-button"
+  },
+  "click::add to cart link": {
+    "strategy": "role",
+    "value": "link",
+    "name": "Add to cart"
+  },
+  "verify::logout link is displayed": {
+    "strategy": "text",
+    "value": "Logout",
+    "name": "Logout link"
+  }
+}

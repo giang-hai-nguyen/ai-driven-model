@@ -1,0 +1,13 @@
+tool: selenium_python
+
+extension: .py
+
+structure:
+  - pages/
+  - tests/
+
+rules:
+  - Use pytest
+  - Use WebDriverWait
+  - POM pattern
+  - Tests call page methods only

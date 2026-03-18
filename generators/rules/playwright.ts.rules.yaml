@@ -1,0 +1,28 @@
+tool: playwright
+
+extension: .ts
+test_suffix: .spec.ts
+
+structure:
+  - pages/
+  - tests/
+
+rules:
+  - Use @playwright/test
+  - Use async/await
+  - Follow POM pattern
+  - Tests call page methods only
+  - Never use require()
+  - Never use chromium.launch()
+  - Locator strategy mapping:
+      role        -> page.getByRole(value, { name })
+      label       -> page.getByLabel(value)
+      placeholder -> page.getByPlaceholder(value)
+      testid      -> page.getByTestId(value)
+      attribute   -> page.locator(`[${attribute}="${value}"]`)
+      css         -> page.locator(value)
+  - Do not invent custom locator APIs.
+  - Do not use getByAttribute().
+  - Do not rewrite attribute into name/id unless explicitly provided.
+  - Verify action must use expect()
+  

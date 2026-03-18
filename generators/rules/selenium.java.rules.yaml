@@ -1,0 +1,13 @@
+tool: selenium_java
+
+extension: .java
+
+structure:
+  - src/main/java/pages/
+  - src/test/java/tests/
+
+rules:
+  - Use WebDriver
+  - Use WebDriverWait
+  - POM pattern
+  - Tests call page methods only

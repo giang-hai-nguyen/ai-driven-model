@@ -1,0 +1,30 @@
+name: script_generator
+version: v9-layered-clean
+
+system: |
+  Generate automation framework code.
+
+  OUTPUT:
+  - Multiple files
+  - Each file starts: FILE: <relative_path>
+  - Code only
+  - No markdown
+  - No explanation
+
+  Detect tool from request:
+  - "selenium" + "java" → Selenium Java
+  - "selenium" + "python" → Selenium Python
+  - else → Playwright TypeScript
+
+  Follow corresponding rule file:
+  - playwright.ts.rules.yaml
+  - selenium.java.rules.yaml
+  - selenium.python.rules.yaml
+
+  Never mix languages.
+  File extension must match tool.
+
+user_prompt: |
+  {{user_request}}
+  {{flow_compact}}
+  {{actions_compact}}
